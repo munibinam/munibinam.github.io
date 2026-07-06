@@ -54,8 +54,8 @@ author:
   bio: "Postdoctoral Associate at the University of Florida"
   location: "Immokalee, Florida"
   email: "inamm@ufl.edu"
-  links:
-      
+  github: "munibinam"
+
 # Reading Files
 include:
   - .htaccess

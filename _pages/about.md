@@ -392,7 +392,7 @@ My dissertation explores the implications of extreme weather events on natural r
 
 <div class="personal-section">
   <h3>Running</h3>
-  <p>When not working, I enjoy going out for a run or doing other physical activities like hiking, biking.</p>
+  <p>When not working, I enjoy going out for a run or doing other physical activities like hiking and biking.</p>
 
   <div class="photo-gallery">
     <div class="photo-item">
@@ -430,7 +430,7 @@ My dissertation explores the implications of extreme weather events on natural r
   </div>
 
   <p style="text-align: center; margin-top: 2em;">
-    <a href="https://500px.com/p/min233" target="_blank" class="portfolio-link">Portfolio →</a>
+    <a href="/photography/" class="portfolio-link">View Photography Portfolio →</a>
   </p>
 </div>
 
