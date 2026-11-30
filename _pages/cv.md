@@ -57,7 +57,7 @@ redirect_from:
 </style>
 
 <div class="download-link-box">
-  <p><a href="/files/Inam_CV_2026.pdf" target="_blank">Download CV (PDF)</a> · Last updated November 2026</p>
+  <p><a href="/files/Inam_CV_2026.pdf" target="_blank">Download CV (PDF)</a> · Last updated November 30, 2026</p>
 </div>
 
 <div class="pdf-container">

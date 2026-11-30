@@ -155,7 +155,7 @@ My approach to research emphasizes methodological rigor with real-world policy a
   <div class="presentation-item">
     <div class="presentation-title">Can Antibiotic Trunk Injection Restore Citrus Profitability in Florida? Evidence from a Grower Survey</div>
     <div class="paper-authors"><strong>Inam, M.</strong>, Wade, T., and Amon, K. (2026)</div>
-    <div class="paper-status">Under review: <em>Food Policy</em></div>
+    <div class="paper-status">Under review: <em>Agricultural and Resource Economics Review</em></div>
   </div>
 
   <div class="presentation-item">

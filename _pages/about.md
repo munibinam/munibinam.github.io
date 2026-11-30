@@ -419,7 +419,7 @@ I also work on the economics of specialty crop production, turning research into
   <p>Using a survey of Florida citrus growers, we examine the adoption of oxytetracycline trunk injection to manage citrus greening, whether growers recover its costs, and the barriers that limit its use.</p>
 
   <div class="chapter-meta">
-    <span class="status-badge">Under Review: <em>Food Policy</em></span>
+    <span class="status-badge">Under Review: <em>Agricultural and Resource Economics Review</em></span>
   </div>
 </div>
 
@@ -443,7 +443,7 @@ I also work on the economics of specialty crop production, turning research into
     <li><strong>1st Place, Job Market Paper Competition</strong> — Southern Agricultural Economics Association, 2025</li>
     <li><strong>3rd Place, Poster Competition</strong> — Southern Agricultural Economics Association, 2023</li>
     <li><strong>James S. and Rosemary Worley Award</strong> — Vanderbilt University, 2020</li>
-    <li><strong>Full-Tuition Merit Scholarship</strong> — Vanderbilt University, 2018–2020</li>
+    <li><strong>Full Merit Scholarship</strong> — Vanderbilt University, 2018–2020</li>
   </ul>
 
   <h3>Technical Skills</h3>
