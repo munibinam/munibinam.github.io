@@ -562,3 +562,35 @@ button.greedy-nav__toggle {
   }
 }
 
+
+/* Mobile navigation: name on its own row, menu links centered below it */
+@media (max-width: 600px) {
+  .greedy-nav {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  .greedy-nav .site-title {
+    width: 100% !important;
+    text-align: center !important;
+    margin-right: 0 !important;
+  }
+
+  .greedy-nav .visible-links {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    overflow: visible !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
+
+  .greedy-nav .visible-links li {
+    margin: 0 !important;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 !important;
+    padding: 0.4em 0.6em !important;
+    font-size: 0.9em !important;
+  }
+}
