@@ -1301,3 +1301,14 @@ button.greedy-nav__toggle {
     padding: 1.2em;
   }
 }
+
+/* Show content immediately instead of the theme's fade-in */
+.masthead,
+.breadcrumbs,
+.page__footer,
+.search-content__inner-wrap,
+#main,
+.page__hero,
+.page__hero--overlay {
+  animation: none !important;
+}
