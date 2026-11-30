@@ -11,7 +11,7 @@ classes: wide
 
 ## Research Philosophy
 
-My approach to research emphasizes methodological rigor with real-world policy applications. I believe advancing our understanding of science requires an interdisciplinary approach and careful attention to how measurement choices affect the conclusions we draw and the policies we recommend. Alongside academic papers, I develop decision-support tools and extension articles that bring this evidence to growers and resource managers.
+My approach to research emphasizes methodological rigor with real-world policy applications. I believe advancing our understanding of science requires an interdisciplinary approach and careful attention to how measurement choices affect the conclusions we draw and the policies we recommend. Alongside academic papers, I develop decision-support tools and extension articles that bring this evidence to growers and resource managers; see my <a href="/extension/">Extension</a> page.
 
 <style>
 
@@ -162,40 +162,6 @@ My approach to research emphasizes methodological rigor with real-world policy a
     <div class="presentation-title">Ensemble Methods for Used Agricultural Equipment Valuation</div>
     <div class="paper-authors">Ortiz, C., Buck, S., Mark, T., Pates, N., and <strong>Inam, M.</strong> (2025)</div>
     <div class="paper-status">Working paper</div>
-  </div>
-</div>
-
-## Extension and Decision Support
-
-<div class="year-section">
-  <div class="year-header">Extension, Decision-Support &amp; Professional Articles</div>
-
-  <div class="presentation-item">
-    <div class="presentation-title"><a href="https://southernagtoday.org/2026/11/23/organic-citrus-national-growth-southern-decline/" target="_blank">Organic Citrus: National Growth, Southern Decline</a></div>
-    <div class="paper-authors"><strong>Inam, M.</strong> and Wade, T. (2026)</div>
-    <div class="paper-status"><em>Southern Ag Today</em> 6(48.5), November 27</div>
-  </div>
-
-  <div class="presentation-item">
-    <div class="presentation-title"><a href="https://swfrec.ifas.ufl.edu/apps/FLCitrus_CoverCrops_PlanningTool.html" target="_blank">Cover Crops Planning Tool for Florida Citrus</a></div>
-    <div class="paper-authors">Wade, T., <strong>Inam, M.</strong>, and Chakravarty, S. (2026)</div>
-    <div class="paper-status">Interactive decision-support tool, UF/IFAS Southwest Florida Research and Education Center</div>
-  </div>
-
-  <div class="presentation-item">
-    <div class="presentation-title">Are Cover Crops a Viable Management Option in Florida Citrus?</div>
-    <div class="paper-authors"><strong>Inam, M.</strong> and Wade, T. (2026)</div>
-  </div>
-
-  <div class="presentation-item">
-    <div class="presentation-title">Cost of Producing Bell Peppers in Southwest Florida in 2024–2025</div>
-    <div class="paper-authors">Wade, T., Foos, M., <strong>Inam, M.</strong>, Fray, C., and Ogisma, L. (2026)</div>
-  </div>
-
-  <div class="presentation-item">
-    <div class="presentation-title">Water Workforce Challenges in Appalachian Kentucky and West Virginia</div>
-    <div class="paper-authors">(2026)</div>
-    <div class="paper-status">Manuscript for <em>Journal AWWA</em></div>
   </div>
 </div>
 

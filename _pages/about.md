@@ -424,7 +424,8 @@ At UF, I also work on the economics of Florida citrus and specialty crops, turni
 </div>
 
 <p style="text-align: center; margin-top: 2em;">
-  <a href="/publications/" class="portfolio-link">All Research, Extension Work &amp; Talks →</a>
+  <a href="/publications/" class="portfolio-link">All Research &amp; Talks →</a>
+  <a href="/extension/" class="portfolio-link" style="margin-left: 0.8em;">Extension Work →</a>
 </p>
 
 <div class="background-section">
