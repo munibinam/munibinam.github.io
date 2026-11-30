@@ -10,68 +10,6 @@ classes: wide
 
 I am a hobbyist photographer and like to travel and photograph landscapes, wildlife, and the night sky. Here is a selection of my favorite shots.
 
-<style>
-.gallery-grid {
-  column-count: 2;
-  column-gap: 1.5em;
-  margin-top: 2em;
-}
-
-.gallery-item {
-  display: inline-block;
-  width: 100%;
-  margin: 0 0 1.5em 0;
-  border: 1px solid #e1e4e8;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-  background: white;
-  break-inside: avoid;
-  transition: all 0.3s ease;
-}
-
-.gallery-item:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-}
-
-.gallery-item img {
-  width: 100%;
-  display: block;
-}
-
-.gallery-caption {
-  padding: 0.8em;
-  text-align: center;
-  color: #666;
-  font-size: 0.9em;
-  border-top: 1px solid #e1e4e8;
-}
-
-.portfolio-link {
-  display: inline-block;
-  color: #3498db;
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 1.05em;
-  padding: 0.8em 1.5em;
-  border: 2px solid #3498db;
-  border-radius: 12px;
-  transition: all 0.3s ease;
-}
-
-.portfolio-link:hover {
-  background: #3498db;
-  color: white;
-}
-
-@media (max-width: 600px) {
-  .gallery-grid {
-    column-count: 1;
-  }
-}
-</style>
-
 <div class="gallery-grid">
   <div class="gallery-item">
     <img src="/images/personal/photo_milky_way.jpg" alt="Milky Way over the Alabama Hills, California" loading="lazy">

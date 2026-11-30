@@ -32,32 +32,6 @@ html {
   padding: 0.3em 0;
 }
 
-/* Page Loading Fade-in */
-body {
-  animation: fadeIn 0.6s ease-in;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-/* Apple-Style Scroll Triggered Animations */
-.scroll-animate {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.scroll-animate.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* Content Max-Width for Readability */
 .page__content,
 .page__inner-wrap {
@@ -99,15 +73,11 @@ p {
 
 /* 3. Accent color for links and hover effects - Enhanced */
 a {
-  transition: color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 a:hover {
   color: #0D7377;
-}
-
-.page__content a:hover {
-  transform: translateX(2px);
 }
 
 .greedy-nav .visible-links a {
@@ -117,7 +87,6 @@ a:hover {
 
 .greedy-nav .visible-links a:hover {
   color: #0D7377;
-  transform: translateY(-1px);
 }
 
 .greedy-nav .site-title {
@@ -153,7 +122,6 @@ a:hover {
 .research-philosophy-section:hover,
 .connect-section:hover {
   box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-  transform: translateY(-2px);
 }
 
 .presentation-item {
@@ -161,7 +129,6 @@ a:hover {
 }
 
 .presentation-item:hover {
-  transform: translateX(5px);
   background: #f0f1f2 !important;
   border-color: #0D7377;
 }
@@ -195,7 +162,6 @@ a:hover {
 }
 
 .back-to-top:hover {
-  transform: translateY(-3px);
   box-shadow: 0 6px 20px rgba(0,0,0,0.25);
   background: #34495e;
 }
@@ -254,7 +220,6 @@ a:hover {
 }
 
 .author__avatar img:hover {
-  transform: scale(1.05);
   box-shadow: 0 6px 25px rgba(0,0,0,0.18);
 }
 
@@ -309,7 +274,7 @@ a:hover {
 }
 
 .author__urls a {
-  color: #3498db;
+  color: #1f6fb2;
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: all 0.2s ease;
@@ -317,7 +282,7 @@ a:hover {
 
 .author__urls a:hover {
   color: #2c3e50;
-  border-bottom-color: #3498db;
+  border-bottom-color: #1f6fb2;
 }
 
 /* Clean up spacing */
@@ -593,4 +558,687 @@ button.greedy-nav__toggle {
     padding: 0.4em 0.6em !important;
     font-size: 0.9em !important;
   }
+}
+
+/* ==========================================================================
+   Page components (moved from per-page <style> blocks)
+   ========================================================================== */
+
+/* Home */
+/* Modern, Minimalist Academic Design */
+
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #1f6fb2;
+  --text-color: #333;
+  --light-bg: #f8f9fa;
+  --border-color: #e1e4e8;
+  --hover-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.focus-areas {
+  text-align: center;
+  padding: 2em 0;
+  margin: 2em 0;
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.focus-areas h2 {
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #666;
+  margin-bottom: 1em;
+  font-weight: 500;
+}
+
+.focus-fields {
+  font-size: 1.05em;
+  color: var(--text-color);
+  font-weight: 400;
+}
+
+.chapter-section {
+  background: white;
+  padding: 1.8em;
+  margin: 1.5em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.chapter-number {
+  display: inline-block;
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.9em;
+  margin-bottom: 0.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chapter-title {
+  font-size: 1.2em;
+  color: var(--primary-color);
+  margin-bottom: 0.8em;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.chapter-title a {
+  color: var(--primary-color);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.chapter-title a:hover {
+  color: var(--accent-color);
+  border-bottom-color: var(--accent-color);
+}
+
+.chapter-section p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95em;
+  margin-bottom: 1em;
+}
+
+.chapter-meta {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  margin-top: 1em;
+  padding-top: 1em;
+  border-top: 1px solid var(--border-color);
+}
+
+.status-badge {
+  display: inline-block;
+  background-color: var(--light-bg);
+  color: #666;
+  padding: 0.3em 0.8em;
+  font-size: 0.8em;
+  font-weight: 500;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.chapter-link-small {
+  display: inline-block;
+  color: var(--accent-color);
+  font-size: 0.8em;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 111, 178, 0.3);
+}
+
+.chapter-link-small:hover {
+  border-bottom-color: var(--accent-color);
+}
+
+.background-section {
+  background-color: white;
+  padding: 2em;
+  margin: 3em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.background-section h3 {
+  color: var(--primary-color);
+  font-size: 1.3em;
+  margin-bottom: 1.5em;
+  font-weight: 400;
+}
+
+.background-section ul {
+  margin-bottom: 1.5em;
+}
+
+.background-section li {
+  margin-bottom: 0.7em;
+  line-height: 1.7;
+  color: #555;
+}
+
+.background-section strong {
+  color: var(--text-color);
+}
+
+.connect-section {
+  background-color: var(--light-bg);
+  padding: 1.5em 2em;
+  text-align: left;
+  margin: 2em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.connect-section h3 {
+  color: var(--primary-color);
+  font-size: 1.2em;
+  margin-bottom: 0.8em;
+  font-weight: 400;
+}
+
+.connect-section p {
+  margin-bottom: 1em;
+  line-height: 1.6;
+  color: #555;
+  font-size: 0.95em;
+}
+
+.connect-links {
+  line-height: 1.7;
+  font-size: 0.95em;
+}
+
+.connect-links a {
+  color: var(--accent-color);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 111, 178, 0.3);
+  transition: border-color 0.2s ease;
+}
+
+.connect-links a:hover {
+  border-bottom-color: var(--accent-color);
+}
+
+/* Personal Interests Section */
+.personal-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 3em auto;
+  padding: 0 1em;
+  font-size: 1.05em;
+  color: #666;
+  line-height: 1.8;
+}
+
+.personal-section {
+  background: white;
+  padding: 2em;
+  margin: 2em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.personal-section h3 {
+  color: var(--primary-color);
+  font-size: 1.3em;
+  margin-bottom: 1em;
+  font-weight: 400;
+}
+
+.personal-section .emoji {
+  font-size: 1.2em;
+  margin-right: 0.3em;
+}
+
+.personal-section p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 1.5em;
+}
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5em;
+  margin-top: 2em;
+}
+
+.photo-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.photo-item:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.photo-item img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-caption {
+  padding: 0.8em;
+  background: white;
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+  border-top: 1px solid var(--border-color);
+}
+
+.portfolio-link {
+  display: inline-block;
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05em;
+  padding: 0.8em 1.5em;
+  border: 2px solid var(--accent-color);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.portfolio-link:hover {
+  background: var(--accent-color);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .chapter-section { padding: 1.5em; }
+  .background-section { padding: 1.5em; }
+
+  .photo-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-item img {
+    height: 250px;
+  }
+
+  .personal-section {
+    padding: 1.5em;
+  }
+}
+
+.news-section {
+  background: white;
+  padding: 1.5em 2em;
+  margin: 1.5em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 1.2em;
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--border-color);
+  color: #555;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-date {
+  flex: 0 0 5.5em;
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .news-section { padding: 1em 1.2em; }
+  .news-list li { flex-direction: column; gap: 0.2em; }
+}
+
+/* Research and Extension */
+
+.year-section {
+  margin: 2em 0;
+  background: white;
+  padding: 2em;
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;
+}
+
+.year-header {
+  color: #2c3e50;
+  font-size: 1.5em;
+  font-weight: 400;
+  margin-bottom: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #e1e4e8;
+  text-align: center;
+}
+
+.presentation-item {
+  margin: 1.3em 0;
+  padding: 1.2em;
+  background: #f8f9fa;
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+}
+
+.presentation-title {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.7em;
+  line-height: 1.5;
+}
+
+.conference-info {
+  color: #555;
+  margin-bottom: 0.4em;
+  font-weight: 500;
+}
+
+.conference-location {
+  color: #666;
+  font-style: italic;
+}
+
+.award-highlight {
+  margin-top: 0.7em;
+  padding: 0.4em 0.8em;
+  background: #f8f9fa;
+  border: 1px solid #e1e4e8;
+  display: inline-block;
+}
+
+.award-text {
+  color: #2c3e50;
+  font-weight: 500;
+  font-size: 0.85em;
+}
+
+.cv-link-section {
+  background-color: #f8f9fa;
+  padding: 1.5em 2em;
+  text-align: left;
+  margin: 2em 0;
+  border: 1px solid #e1e4e8;
+}
+
+.cv-link-section p {
+  line-height: 1.6;
+  color: #555;
+  font-size: 0.95em;
+  margin-bottom: 0.8em;
+}
+
+.cv-link-section a {
+  color: #1f6fb2;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 111, 178, 0.3);
+  transition: border-color 0.2s ease;
+}
+
+.cv-link-section a:hover {
+  border-bottom-color: #1f6fb2;
+}
+
+.paper-authors {
+  color: #555;
+  font-size: 0.95em;
+  margin-bottom: 0.4em;
+}
+
+.paper-status {
+  color: #666;
+  font-style: italic;
+  font-size: 0.95em;
+}
+
+.presentation-title a {
+  color: #2c3e50;
+  border-bottom: 1px solid rgba(31, 111, 178, 0.4);
+  text-decoration: none;
+}
+
+.presentation-title a:hover {
+  color: #1f6fb2;
+}
+
+@media (max-width: 768px) {
+  .year-section { padding: 1.5em; }
+  .presentation-item { padding: 1em; }
+}
+
+/* Teaching */
+
+.teaching-section {
+  background: white;
+  padding: 1.8em;
+  margin: 1.5em 0;
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.role-header {
+  display: inline-block;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.9em;
+  margin-bottom: 0.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.course-title {
+  font-size: 1.2em;
+  color: #2c3e50;
+  margin-bottom: 0.8em;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.course-meta {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 1em;
+  line-height: 1.6;
+}
+
+.course-description {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95em;
+  margin-bottom: 1em;
+}
+
+.teaching-footer {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  margin-top: 1em;
+  padding-top: 1em;
+  border-top: 1px solid #e1e4e8;
+}
+
+.evaluation-badge {
+  display: inline-block;
+  background-color: #f8f9fa;
+  color: #2c3e50;
+  padding: 0.3em 0.8em;
+  font-size: 0.85em;
+  font-weight: 600;
+  border: 1px solid #e1e4e8;
+  border-radius: 3px;
+}
+
+.course-link {
+  display: inline-block;
+  color: #1f6fb2;
+  text-decoration: none;
+  font-size: 0.85em;
+  font-weight: 500;
+  padding: 0.3em 0.8em;
+  border: 1px solid #1f6fb2;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.course-link:hover {
+  background-color: #1f6fb2;
+  color: white;
+}
+
+/* CV */
+.pdf-container {
+  width: 100%;
+  height: 1400px;
+  margin: 2em 0 3em 0;
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.download-link-box {
+  text-align: center;
+  margin: 2em 0 3em 0;
+  padding: 1.2em;
+  background: #f8f9fa;
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;
+}
+
+.download-link-box a {
+  color: #1f6fb2;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 2px solid #1f6fb2;
+  padding-bottom: 2px;
+  transition: all 0.2s ease;
+}
+
+.download-link-box a:hover {
+  color: #2c3e50;
+  border-bottom-color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  .pdf-container {
+    height: 900px;
+  }
+}
+
+/* Photography */
+.gallery-grid {
+  column-count: 2;
+  column-gap: 1.5em;
+  margin-top: 2em;
+}
+
+.gallery-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 1.5em 0;
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  background: white;
+  break-inside: avoid;
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+}
+
+.gallery-caption {
+  padding: 0.8em;
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+  border-top: 1px solid #e1e4e8;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    column-count: 1;
+  }
+}
+
+/* Mobile profile card: small photo beside name and bio, links on one line */
+@media (max-width: 768px) {
+  .sidebar {
+    padding: 1em !important;
+    margin-bottom: 1em !important;
+  }
+
+  .sidebar [itemscope] {
+    display: grid !important;
+    grid-template-columns: 64px 1fr;
+    column-gap: 1em;
+    align-items: center;
+  }
+
+  .sidebar .author__avatar {
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .sidebar .author__avatar img {
+    width: 64px !important;
+    height: 64px !important;
+    max-width: 64px !important;
+    border-width: 2px !important;
+  }
+
+  .sidebar .author__name,
+  .sidebar .author__bio,
+  .sidebar .author__content p {
+    text-align: left !important;
+    margin: 0 !important;
+  }
+
+  .sidebar .author__urls-wrapper {
+    grid-column: 1 / -1;
+    margin-top: 0.8em !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3em 1.2em;
+    margin-top: 0 !important;
+  }
+
+  .sidebar .author__urls li {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* Collapsible abstracts on the home page */
+.abstract {
+  margin: -0.4em 0 1em 0;
+}
+
+.abstract summary {
+  cursor: pointer;
+  color: #1f6fb2;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.abstract p {
+  margin-top: 0.8em;
 }

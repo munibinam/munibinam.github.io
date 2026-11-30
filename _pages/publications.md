@@ -13,130 +13,14 @@ classes: wide
 
 My approach to research emphasizes methodological rigor with real-world policy applications. I believe advancing our understanding of science requires an interdisciplinary approach and careful attention to how measurement choices affect the conclusions we draw and the policies we recommend. Alongside academic papers, I develop decision-support tools and extension articles that bring this evidence to growers and resource managers; see my <a href="/extension/">Extension</a> page.
 
-<style>
-
-/* Removed boxy styling - clean simple text now */
-
-.year-section {
-  margin: 2em 0;
-  background: white;
-  padding: 2em;
-  border: 1px solid #e1e4e8;
-  border-radius: 16px;
-}
-
-.year-header {
-  color: #2c3e50;
-  font-size: 1.5em;
-  font-weight: 400;
-  margin-bottom: 1.5em;
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid #e1e4e8;
-  text-align: center;
-}
-
-.presentation-item {
-  margin: 1.3em 0;
-  padding: 1.2em;
-  background: #f8f9fa;
-  border: 1px solid #e1e4e8;
-  border-radius: 12px;
-}
-
-.presentation-title {
-  font-weight: 500;
-  color: #2c3e50;
-  margin-bottom: 0.7em;
-  line-height: 1.5;
-}
-
-.conference-info {
-  color: #555;
-  margin-bottom: 0.4em;
-  font-weight: 500;
-}
-
-.conference-location {
-  color: #666;
-  font-style: italic;
-}
-
-.award-highlight {
-  margin-top: 0.7em;
-  padding: 0.4em 0.8em;
-  background: #f8f9fa;
-  border: 1px solid #e1e4e8;
-  display: inline-block;
-}
-
-.award-text {
-  color: #2c3e50;
-  font-weight: 500;
-  font-size: 0.85em;
-}
-
-.cv-link-section {
-  background-color: #f8f9fa;
-  padding: 1.5em 2em;
-  text-align: left;
-  margin: 2em 0;
-  border: 1px solid #e1e4e8;
-}
-
-.cv-link-section p {
-  line-height: 1.6;
-  color: #555;
-  font-size: 0.95em;
-  margin-bottom: 0.8em;
-}
-
-.cv-link-section a {
-  color: #3498db;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(52, 152, 219, 0.3);
-  transition: border-color 0.2s ease;
-}
-
-.cv-link-section a:hover {
-  border-bottom-color: #3498db;
-}
-
-.paper-authors {
-  color: #555;
-  font-size: 0.95em;
-  margin-bottom: 0.4em;
-}
-
-.paper-status {
-  color: #666;
-  font-style: italic;
-  font-size: 0.95em;
-}
-
-.presentation-title a {
-  color: #2c3e50;
-  border-bottom: 1px solid rgba(52, 152, 219, 0.4);
-  text-decoration: none;
-}
-
-.presentation-title a:hover {
-  color: #3498db;
-}
-
-@media (max-width: 768px) {
-  .year-section { padding: 1.5em; }
-  .presentation-item { padding: 1em; }
-}
-</style>
-
 ## Research Papers
 
 <div class="year-section">
   <div class="year-header">Working Papers</div>
 
   <div class="presentation-item">
-    <div class="presentation-title"><a href="https://www.dropbox.com/scl/fi/cgcfv59vz63c433yha5wu/Job_Market_Paper_INAM.pdf?rlkey=cy58pr2e0fi9k6vgcowmjtr6p&amp;e=1&amp;st=gqz4tzew&amp;dl=0" target="_blank">Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States</a></div>
-    <div class="paper-authors"><strong>Inam, M.</strong> (2026). Job Market Paper</div>
+    <div class="presentation-title"><a href="/files/Inam_JMP_2026.pdf" target="_blank">Order of Operations in Weather Measurement: Interpolation, Nonlinearity, and Estimated Climate Impacts on Agriculture</a></div>
+    <div class="paper-authors"><strong>Inam, M.</strong> and Buck, S. (2026). Job Market Paper</div>
     <div class="paper-status">Under review: <em>AER: Insights</em></div>
   </div>
 
