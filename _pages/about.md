@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Postdoctoral Research Associate at the University of Florida"
+excerpt: "Applied economist working on natural resource and agricultural economics"
 author_profile: true
 redirect_from:
   - /about/
@@ -347,9 +347,9 @@ classes: wide
 
 ## About
 
-I am an applied economist and Postdoctoral Research Associate in the Natural Resource Economics Program at the University of Florida's Southwest Florida Research and Education Center (Food and Resource Economics). My research uses econometric methods to study how agriculture and water resources respond to extreme weather and policy, with the goal of producing rigorous evidence that informs resource management.
+I am an applied economist working in natural resource and agricultural economics. My research uses econometric methods to study how agriculture and water resources respond to extreme weather and policy, with the goal of producing rigorous evidence that informs resource management.
 
-At UF, I also work on the economics of Florida citrus and specialty crops, turning research into decision-support tools and articles for growers and extension audiences. I received my Ph.D. in Agricultural Economics from the University of Kentucky in 2026.
+I also work on the economics of specialty crop production, turning research into decision-support tools and articles for growers and other practitioners.
 
 <div class="focus-areas">
   <h2>Research Fields</h2>
@@ -366,7 +366,7 @@ At UF, I also work on the economics of Florida citrus and specialty crops, turni
     <li><span class="news-date">Nov 2026</span><span>Invited speaker on the economics of organic citrus production at <a href="https://organic-center.org/science-grove-research-organic-solutions-citrus-greening" target="_blank">Science in the Grove</a>, The Organic Center</span></li>
     <li><span class="news-date">2026</span><span>Released the <a href="https://swfrec.ifas.ufl.edu/apps/FLCitrus_CoverCrops_PlanningTool.html" target="_blank">Cover Crops Planning Tool for Florida Citrus</a>, an interactive decision-support tool for growers</span></li>
     <li><span class="news-date">2026</span><span>Seminar at Mississippi State University, Department of Agricultural Economics</span></li>
-    <li><span class="news-date">2026</span><span>Completed my Ph.D. at the University of Kentucky and joined the University of Florida as a Postdoctoral Research Associate</span></li>
+    <li><span class="news-date">2026</span><span>Completed my Ph.D. in Agricultural Economics and began a postdoctoral position</span></li>
     <li><span class="news-date">2025</span><span>1st place, Job Market Paper Competition, Southern Agricultural Economics Association</span></li>
   </ul>
 </div>

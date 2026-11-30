@@ -11,7 +11,7 @@ classes: wide
 
 ## Extension and Decision Support
 
-At the University of Florida's Southwest Florida Research and Education Center, I work with growers, extension agents, and industry partners on the economics of Florida citrus and specialty crops. This work turns research into practical decision-support tools, cost-of-production budgets, and articles that help producers weigh management options.
+I work with growers, extension professionals, and industry partners on the economics of agricultural production. This work turns research into practical decision-support tools, cost-of-production budgets, and articles that help producers weigh management options.
 
 <style>
 
