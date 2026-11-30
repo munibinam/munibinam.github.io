@@ -9,7 +9,7 @@ author_profile: false
 
 <ul class="pub-list">
   <li>
-    <div class="pub-title"><span class="pub-tag">Job market paper</span> <a href="/files/Inam_JMP_2026.pdf" target="_blank">Order of Operations in Weather Measurement: Interpolation, Nonlinearity, and Estimated Climate Impacts on Agriculture</a></div>
+    <div class="pub-title"><a href="/files/Inam_JMP_2026.pdf" target="_blank">Order of Operations in Weather Measurement: Interpolation, Nonlinearity, and Estimated Climate Impacts on Agriculture</a></div>
     <div class="pub-meta"><strong>Inam, M.</strong> and Buck, S. (2026)</div>
     <div class="pub-meta pub-status">Under review, <em>AER: Insights</em> · 1st Place, SAEA Job Market Paper Competition, 2025</div>
     <details class="pub-links">
