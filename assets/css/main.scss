@@ -4,44 +4,839 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap');
+/* Preload critical fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 
-/* ==========================================================================
-   Base: one centered column, one font, one accent color
-   ========================================================================== */
+/* Modern enhancements */
 
-$accent: #00698f;
-$text: #1a1a1a;
-$muted: #555;
-$rule: #e5e5e5;
-$column: 760px;
-
+/* 1. Smooth scroll behavior */
 html {
   scroll-behavior: smooth;
-  font-size: 17px;
 }
 
+/* Sticky Navigation with Scroll Blur Effect */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: none;
+  border-bottom: 1px solid #e1e4e8;
+  transition: all 0.3s ease;
+}
+
+.masthead.scrolled {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: none;
+  padding: 0.3em 0;
+}
+
+/* Content Max-Width for Readability */
+.page__content,
+.page__inner-wrap {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 2. Better typography hierarchy */
 body {
-  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 1rem;
-  line-height: 1.6;
-  color: $text;
-  background-color: #fff;
+  font-size: 17px;
+  line-height: 1.7;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  line-height: 1.3;
+  margin-bottom: 0.8em;
+}
+
+h2 {
+  line-height: 1.4;
+  margin-bottom: 0.6em;
+  margin-top: 1.5em;
+}
+
+.page__content {
+  font-size: 1em;
+}
+
+p {
+  margin-bottom: 1.3em;
+}
+
+/* 3. Accent color for links and hover effects - Enhanced */
 a {
-  color: $accent;
-  text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 a:hover {
-  color: darken($accent, 10%);
+  color: #0D7377;
+}
+
+.greedy-nav .visible-links a {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.greedy-nav .visible-links a:hover {
+  color: #0D7377;
+}
+
+.greedy-nav .site-title {
+  font-size: 1.15em !important;
+  font-variant: small-caps !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.5px !important;
+}
+
+.greedy-nav .site-title:hover {
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+/* Back to Top Button - Clean Design */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.back-to-top svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.back-to-top:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  background: #34495e;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 768px) {
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .back-to-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Modern Sidebar Styling */
+
+/* Sidebar container */
+.sidebar {
+  padding: 1em 1em 1.5em;
+  margin-top: 1.5em;
+  position: sticky;
+  top: 80px;
+}
+
+/* Profile Picture - Larger and more prominent */
+.author__avatar {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.5em;
+  position: relative;
+  z-index: 1;
+}
+
+.author__avatar img {
+  max-width: 140px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 1px solid #e1e4e8;
+  object-fit: cover;
+}
+
+/* Author name */
+.author__name {
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+  font-size: 1.4em;
+  font-weight: 500;
+  color: #2c3e50;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* Bio text */
+.author__bio {
+  margin-top: 0.5em;
+  margin-bottom: 1.2em;
+  font-size: 0.95em;
+  color: #666;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Author URLs/links section */
+.author__urls-wrapper {
+  margin-top: 1.5em;
+}
+
+.author__urls {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Individual info items (location, email, etc.) */
+.author__urls li {
+  margin-bottom: 0.8em;
+  font-size: 0.9em;
+  color: #555;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.author__urls li strong {
+  color: #2c3e50;
+  font-weight: 500;
+  margin-right: 0.5em;
+}
+
+.author__urls a {
+  color: #1f6fb2;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.author__urls a:hover {
+  color: #2c3e50;
+  border-bottom-color: #1f6fb2;
+}
+
+/* Clean up spacing */
+.author__content {
+  margin-top: 0;
+}
+
+.author__content p {
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    padding: 1.5em 1em !important;
+    margin-bottom: 2em !important;
+    margin-top: 1em !important;
+    display: block !important;
+    position: relative !important;
+    top: auto !important;
+  }
+
+  .page__content {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+
+  .sidebar .author__avatar {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    position: relative !important;
+    height: 120px !important;
+  }
+
+  .sidebar .author__avatar img {
+    max-width: 100px !important;
+    width: 100px !important;
+    height: 100px !important;
+    display: block !important;
+    margin: 0 auto !important;
+    position: relative !important;
+  }
+
+  .sidebar .author__content {
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .sidebar .author__name {
+    font-size: 0.95em !important;
+    margin-top: 1em !important;
+  }
+
+  .sidebar .author__bio {
+    font-size: 0.8em !important;
+  }
+
+  .sidebar .author__urls-wrapper {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    background: none !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .sidebar .author__urls {
+    margin-top: 1em !important;
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .sidebar .author__urls li {
+    font-size: 0.75em !important;
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+  }
+
+  /* Hide Follow button on mobile */
+  .sidebar .author__urls-wrapper button {
+    display: none !important;
+  }
+}
+
+body {
+  background-color: #fff;
+}
+
+.page {
+  background: transparent;
+  margin: 2em auto;
+  padding: 2em;
+  max-width: 1400px;
+}
+
+@media (max-width: 768px) {
+  .page {
+    margin: 0;
+    padding: 1em;
+    box-shadow: none;
+  }
+}
+
+/* Make CV navigation link look exactly like other tabs */
+.greedy-nav .visible-links a[target="_blank"] {
+  /* Remove external link styling */
+  background: none !important;
+  padding: 0.5rem 1rem !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.greedy-nav .visible-links a[target="_blank"]::after {
+  /* Remove external link icon */
+  content: none !important;
+  display: none !important;
+}
+
+/* Remove all special CV link styling everywhere */
+a[href*="CV_INAM.pdf"] {
+  display: inline !important;
+  background: none !important;
+  color: inherit !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Remove location icon from sidebar */
+.author__content p::before,
+.author__bio::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Hide hamburger menu */
+.greedy-nav__toggle,
+button.greedy-nav__toggle {
+  display: none !important;
+}
+
+/* Mobile optimization - using smaller breakpoint for phones */
+@media (max-width: 600px) {
+  /* Ultra compact navigation on mobile */
+  .masthead {
+    padding: 0.15em 0 !important;
+  }
+
+  .greedy-nav {
+    padding-left: 0.25em !important;
+    padding-right: 0.25em !important;
+  }
+
+  .greedy-nav .site-title {
+    font-size: 0.85em !important;
+    padding: 0.3em 0.2em !important;
+    margin-right: 0.25em !important;
+  }
+
+  .greedy-nav .visible-links {
+    gap: 0.1em !important;
+  }
+
+  .greedy-nav .visible-links li {
+    margin: 0 0.1em !important;
+  }
+
+  .greedy-nav .visible-links a {
+    padding: 0.3em 0.25em !important;
+    font-size: 0.8em !important;
+  }
+
+  /* Reduce page title spacing */
+  h1 {
+    font-size: 1.5em !important;
+    margin-bottom: 0.3em !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Tighter body text */
+  body {
+    font-size: 15px !important;
+  }
+
+  /* Reduce padding in sections */
+  .page__content {
+    padding: 1em 0.5em !important;
+  }
+}
+
+/* FORCE navigation to always be visible */
+.greedy-nav .visible-links {
+  display: flex !important;
+  position: static !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.greedy-nav .hidden-links {
+  display: none !important;
+}
+
+.greedy-nav .visible-links li {
+  display: inline-block !important;
+  margin: 0 0.5em !important;
+}
+
+/* Override any media queries */
+@media screen and (min-width: 0px) {
+  .greedy-nav .visible-links {
+    display: flex !important;
+    visibility: visible !important;
+  }
+
+  .greedy-nav__toggle {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 9999px) {
+  .greedy-nav .visible-links {
+    display: flex !important;
+    visibility: visible !important;
+  }
+}
+
+
+/* Mobile navigation: name on its own row, menu links centered below it */
+@media (max-width: 600px) {
+  .greedy-nav {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  .greedy-nav .site-title {
+    width: 100% !important;
+    text-align: center !important;
+    margin-right: 0 !important;
+  }
+
+  .greedy-nav .visible-links {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    overflow: visible !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
+
+  .greedy-nav .visible-links li {
+    margin: 0 !important;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 !important;
+    padding: 0.4em 0.6em !important;
+    font-size: 0.9em !important;
+  }
+}
+
+/* ==========================================================================
+   Page components
+   ========================================================================== */
+
+/* Short intro and field line on the home page */
+.fields-line {
+  color: #555;
+  font-size: 0.95em;
+}
+
+/* Publication-style entries (papers, articles, tools, reports) */
+.pub-list {
+  list-style: none;
+  margin: 0 0 1.5em 0;
+  padding: 0;
+}
+
+.pub-list > li {
+  padding: 0.9em 0;
+  border-bottom: 1px solid #e1e4e8;
+  margin: 0;
+}
+
+.pub-list > li:last-child {
+  border-bottom: none;
+}
+
+.pub-title {
+  font-weight: 500;
+  color: #222;
+  line-height: 1.45;
+}
+
+.pub-title a {
+  color: #1f6fb2;
+  text-decoration: none;
+}
+
+.pub-title a:hover {
   text-decoration: underline;
 }
 
-.page__content a {
-  color: $accent;
+.pub-authors,
+.pub-status {
+  font-size: 0.9em;
+  color: #555;
+  line-height: 1.5;
+}
+
+.pub-status {
+  font-style: italic;
+}
+
+.pub-summary {
+  font-size: 0.93em;
+  color: #444;
+  margin: 0.4em 0 0.3em 0;
+}
+
+.pub-award {
+  font-size: 0.85em;
+  color: #7a5c00;
+  font-weight: 500;
+}
+
+/* Talks and presentations: compact lists under year headings */
+.talk-list {
+  margin: 0 0 1em 0;
+  padding-left: 1.2em;
+}
+
+.talk-list li {
+  margin-bottom: 0.5em;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.talk-venue {
+  color: #555;
+}
+
+/* Recent highlights */
+.news-list {
+  list-style: none;
+  margin: 0 0 1.5em 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 1.2em;
+  padding: 0.35em 0;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.news-date {
+  flex: 0 0 5.5em;
+  color: #555;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Background lists (education, honors) */
+.cv-list {
+  list-style: none;
+  margin: 0 0 1.2em 0;
+  padding: 0;
+}
+
+.cv-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 0.25em 0;
+  font-size: 0.95em;
+}
+
+.cv-list .cv-year {
+  color: #555;
+  white-space: nowrap;
+}
+
+/* Teaching */
+.course {
+  padding: 0.6em 0 1.2em 0;
+  border-bottom: 1px solid #e1e4e8;
+  margin-bottom: 1em;
+}
+
+.course:last-of-type {
+  border-bottom: none;
+}
+
+.course h3 {
+  margin: 0 0 0.2em 0;
+  font-size: 1.05em;
+  font-weight: 500;
+}
+
+.course-meta {
+  color: #555;
+  font-size: 0.9em;
+  margin-bottom: 0.6em;
+}
+
+.course p {
+  font-size: 0.95em;
+  margin-bottom: 0.5em;
+}
+
+.course-links {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Plain call-to-action link used at the end of sections */
+.more-link {
+  font-size: 0.95em;
+}
+
+/* CV */
+.pdf-container {
+  width: 100%;
+  height: 1400px;
+  margin: 1em 0 3em 0;
+  border: 1px solid #e1e4e8;
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.download-line {
+  margin: 0.5em 0 0 0;
+  color: #555;
+  font-size: 0.95em;
+}
+
+@media (max-width: 768px) {
+  .pdf-container {
+    height: 900px;
+  }
+}
+
+/* Photography */
+.gallery-grid {
+  column-count: 2;
+  column-gap: 1.5em;
+  margin-top: 2em;
+}
+
+.gallery-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 1.5em 0;
+  break-inside: avoid;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+}
+
+.gallery-caption {
+  padding: 0.8em;
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    column-count: 1;
+  }
+}
+
+/* Mobile profile card: small photo beside name and bio, links on one line */
+@media (max-width: 768px) {
+  .sidebar {
+    padding: 1em 0.5em !important;
+    margin-bottom: 1em !important;
+    border-bottom: 1px solid #e1e4e8;
+  }
+
+  .sidebar [itemscope] {
+    display: grid !important;
+    grid-template-columns: 64px 1fr;
+    column-gap: 1em;
+    align-items: center;
+  }
+
+  .sidebar .author__avatar {
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .sidebar .author__avatar img {
+    width: 64px !important;
+    height: 64px !important;
+    max-width: 64px !important;
+    border-width: 2px !important;
+  }
+
+  .sidebar .author__name,
+  .sidebar .author__bio,
+  .sidebar .author__content p {
+    text-align: left !important;
+    margin: 0 !important;
+  }
+
+  .sidebar .author__urls-wrapper {
+    grid-column: 1 / -1;
+    margin-top: 0.8em !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3em 1.2em;
+    margin-top: 0 !important;
+  }
+
+  .sidebar .author__urls li {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* Collapsible abstracts on the home page */
+.abstract {
+  margin: -0.4em 0 1em 0;
+}
+
+.abstract summary {
+  cursor: pointer;
+  color: #1f6fb2;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.abstract p {
+  margin-top: 0.8em;
+}
+
+/* Profile links are always shown inline, so drop the theme's dropdown pointer */
+.author__urls:before,
+.author__urls:after {
+  display: none !important;
+}
+
+/* Phone spacing fixes */
+@media (max-width: 768px) {
+  .sidebar [itemscope] {
+    margin: 0 !important;
+  }
+
+  .page {
+    padding-top: 0 !important;
+  }
+
+  .page__inner-wrap {
+    margin-top: 0 !important;
+  }
+
+  .page__content > h2:first-child {
+    margin-top: 0.5em !important;
+  }
+
+  .news-list li,
+  .cv-list li {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .news-date {
+    flex-basis: auto;
+  }
 }
 
 /* Show content immediately instead of the theme's fade-in */
@@ -55,484 +850,166 @@ a:hover {
   animation: none !important;
 }
 
-/* ==========================================================================
-   Top bar: name on the left, links on the right, aligned with the column
-   ========================================================================== */
+/* Keep the content column full width even on pages without long text (e.g., the CV viewer) */
+@media (min-width: 1024px) {
+  #main {
+    width: 100%;
+  }
 
-.masthead {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid $rule;
-  box-shadow: none;
+  .page {
+    width: calc(100% - 300px);
+  }
+
+  .page__inner-wrap,
+  .page__content {
+    width: 100%;
+  }
 }
 
-.masthead__inner-wrap {
-  max-width: $column + 40px;
-  padding: 0.6em 20px;
-}
-
-.greedy-nav {
-  min-height: 0;
-  background: transparent;
-}
-
-.greedy-nav .site-title {
-  font-size: 1.05rem !important;
-  font-weight: 600 !important;
-  letter-spacing: 0;
-  padding: 0 !important;
-  color: $text;
-}
-
-.greedy-nav .visible-links {
-  display: flex !important;
-  position: static !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-  justify-content: flex-end;
-}
-
-.greedy-nav .visible-links li {
-  display: inline-block !important;
-  margin: 0 0 0 1.4em !important;
-}
-
-.greedy-nav .visible-links a {
-  margin: 0 !important;
-  padding: 0.3em 0 !important;
-  font-size: 0.95rem;
-  color: $muted;
-}
-
-.greedy-nav .visible-links a:hover {
-  color: $accent;
-  text-decoration: none;
-}
-
-.greedy-nav .visible-links a:before {
-  display: none;
-}
-
-.greedy-nav .hidden-links,
-.greedy-nav__toggle,
-button.greedy-nav__toggle {
-  display: none !important;
-}
-
-/* ==========================================================================
-   Page column
-   ========================================================================== */
-
-#main {
-  max-width: $column + 40px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.page {
-  float: none !important;
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 1.6em 0 0 0 !important;
-}
-
-.page__inner-wrap,
-.page__content {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 0;
-  font-size: 1rem;
-}
-
-.page__title {
-  font-size: 1.6rem;
-  font-weight: 600;
-  margin: 0 0 0.6em 0;
-}
-
-.page__content h2 {
-  font-size: 1.15rem;
-  font-weight: 600;
-  margin: 2em 0 0.6em 0;
-  padding: 0;
-  border-bottom: none;
-}
-
-.page__content > h2:first-child {
-  margin-top: 0;
-}
-
-.page__content h3 {
-  font-size: 1rem;
-  font-weight: 600;
-  color: $muted;
-  margin: 1.2em 0 0.4em 0;
-}
-
-.page__content p,
-.page__content li {
-  margin-bottom: 0.7em;
-}
-
+/* Light footer instead of the theme's black bar */
 .page__footer {
-  margin-top: 3em;
   background-color: #f7f7f7 !important;
   color: #666 !important;
-  border-top: 1px solid $rule;
-}
-
-.page__footer footer {
-  max-width: $column + 40px;
-  padding: 1em 20px;
+  border-top: 1px solid #e1e4e8;
 }
 
 .page__footer a,
 .page__footer-copyright {
   color: #666 !important;
-  font-size: 0.8rem;
+}
+
+/* One link color throughout the content */
+.page__content a {
+  color: #1f6fb2;
 }
 
 /* ==========================================================================
-   Home: short bio beside a photo
+   Tighter vertical rhythm and consistent alignment
    ========================================================================== */
 
-.intro {
-  display: flex;
-  align-items: flex-start;
-  gap: 2em;
+body {
+  line-height: 1.6;
+}
+
+.page__content p,
+.page__content li {
+  margin-bottom: 0.8em;
+}
+
+/* Start the content right under the menu, level with the sidebar */
+.page {
+  margin-top: 0;
+  margin-bottom: 1em;
+  padding-top: 1.5em;
+}
+
+.page__inner-wrap {
+  margin-top: 0;
+}
+
+.sidebar {
+  margin-top: 0;
+  padding-top: 1.5em;
+}
+
+.page__content > :first-child {
+  margin-top: 0;
+}
+
+.page__content h2 {
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  padding-bottom: 0.3em;
+}
+
+/* Paper and list entries */
+.page__content .pub-list {
   margin-bottom: 0.5em;
 }
 
-.intro-text {
-  flex: 1;
-}
-
-.page__content .intro-name {
-  font-size: 1.9rem;
-  font-weight: 600;
-  margin: 0 0 0.4em 0;
-}
-
-.intro-photo {
-  flex: 0 0 190px;
-  width: 190px;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 6px;
-}
-
-.intro-links {
-  font-size: 0.95rem;
-}
-
-.contact-line,
-.aside-line,
-.more-link {
-  font-size: 0.92rem;
-  color: $muted;
-}
-
-.contact-line {
-  margin-top: 2em;
-  padding-top: 1em;
-  border-top: 1px solid $rule;
-}
-
-/* ==========================================================================
-   Papers, articles, tools and reports
-   ========================================================================== */
-
-.pub-list {
-  list-style: none;
-  margin: 0 0 0.6em 0;
-  padding: 0;
-}
-
 .page__content .pub-list > li {
-  margin: 0 0 1.1em 0;
-  padding: 0;
+  padding: 0.7em 0;
+  margin: 0;
 }
 
-.pub-title {
-  font-weight: 500;
-  line-height: 1.4;
+.page__content .pub-summary {
+  margin: 0.3em 0 0.2em 0;
 }
 
-.pub-title a {
-  color: $text !important;
+.page__content .abstract {
+  margin: 0;
 }
 
-.pub-title a:hover {
-  color: $accent !important;
+.page__content .abstract p {
+  margin: 0.5em 0 0 0;
 }
 
-.pub-tag {
-  display: inline-block;
-  font-size: 0.68rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: $accent;
-  border: 1px solid $accent;
-  border-radius: 3px;
-  padding: 0 0.4em;
-  margin-right: 0.3em;
-  vertical-align: 0.15em;
-}
-
-.pub-meta {
-  font-size: 0.9rem;
-  color: $muted;
-  line-height: 1.45;
-}
-
-.pub-links {
-  font-size: 0.88rem;
-  margin-top: 0.15em;
-}
-
-.pub-links summary {
-  list-style: none;
-  cursor: pointer;
-  display: inline;
-}
-
-.pub-links summary::-webkit-details-marker {
-  display: none;
-}
-
-.abs-toggle {
-  color: $accent;
-}
-
-.pub-links[open] .abs-toggle {
-  text-decoration: underline;
-}
-
-.page__content .pub-links p {
-  font-size: 0.92rem;
-  color: #333;
-  margin: 0.4em 0 0 0;
-  padding-left: 0.8em;
-  border-left: 2px solid $rule;
-}
-
-/* Talks and presentations */
-.talk-list {
-  margin: 0 0 0.8em 0;
-  padding-left: 1.1em;
+.page__content .news-list li,
+.page__content .cv-list li {
+  margin: 0;
+  padding: 0.2em 0;
 }
 
 .page__content .talk-list li {
   margin-bottom: 0.35em;
-  font-size: 0.95rem;
-  line-height: 1.5;
 }
 
-.talk-venue {
-  color: $muted;
+.page__content .more-link,
+.page__content .fields-line {
+  margin-bottom: 0.6em;
 }
 
-/* News */
-.news-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.page__footer {
+  margin-top: 2em;
 }
 
-.page__content .news-list li {
-  display: flex;
-  gap: 1em;
-  margin: 0;
-  padding: 0.15em 0;
-  font-size: 0.95rem;
-}
-
-.news-date {
-  flex: 0 0 5em;
-  color: $muted;
-  font-variant-numeric: tabular-nums;
-}
-
-/* ==========================================================================
-   Teaching
-   ========================================================================== */
-
-.course {
-  margin-bottom: 1.4em;
-}
-
-.page__content .course h3 {
-  margin: 0 0 0.15em 0;
-  font-size: 1rem;
-  font-weight: 500;
-  color: $text;
-}
-
-.course-meta {
-  color: $muted;
-  font-size: 0.9rem;
-  margin-bottom: 0.4em;
-}
-
-.page__content .course p {
-  font-size: 0.95rem;
-  margin-bottom: 0.3em;
-}
-
-.course-links {
-  font-size: 0.9rem;
-  color: $muted;
-}
-
-/* ==========================================================================
-   CV
-   ========================================================================== */
-
-.download-line {
-  color: $muted;
-  font-size: 0.95rem;
-}
-
-.pdf-container {
-  width: 100%;
-  height: 1100px;
-  margin: 1em 0 2em 0;
-  border: 1px solid $rule;
-}
-
-.pdf-container iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-/* ==========================================================================
-   Photography
-   ========================================================================== */
-
-.gallery-grid {
-  column-count: 2;
-  column-gap: 1.2em;
-  margin-top: 1.5em;
-}
-
-.gallery-item {
-  display: inline-block;
-  width: 100%;
-  margin: 0 0 1.2em 0;
-  break-inside: avoid;
-}
-
-.gallery-item img {
-  width: 100%;
-  display: block;
-}
-
-.gallery-caption {
-  padding: 0.4em 0;
-  color: $muted;
-  font-size: 0.85rem;
-}
-
-/* ==========================================================================
-   Back to top button
-   ========================================================================== */
-
-.back-to-top {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  width: 40px;
-  height: 40px;
-  background: #fff;
-  color: $muted;
-  border: 1px solid $rule;
-  border-radius: 50%;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.2s ease;
-  z-index: 999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-}
-
-.back-to-top svg {
-  display: block;
-  width: 18px;
-  height: 18px;
-}
-
-.back-to-top:hover {
-  color: $accent;
-}
-
-.back-to-top.visible {
-  opacity: 1;
-  visibility: visible;
-}
-
-/* ==========================================================================
-   Phones
-   ========================================================================== */
-
-@media (max-width: 600px) {
-  html {
-    font-size: 16px;
+/* Phones: one left edge for the profile card and the content */
+@media (max-width: 768px) {
+  #main {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
   }
 
-  .greedy-nav {
-    flex-wrap: wrap !important;
+  .sidebar {
+    padding: 1em 0 !important;
   }
 
-  .greedy-nav .site-title {
-    width: 100% !important;
+  .page {
+    padding: 0 !important;
   }
 
-  .greedy-nav .visible-links {
-    flex: 1 1 100% !important;
-    width: 100% !important;
-    overflow: visible !important;
-    justify-content: flex-start;
-    flex-wrap: wrap !important;
+  .page__content {
+    padding: 1em 0 0 0 !important;
   }
 
-  .greedy-nav .visible-links li {
-    margin: 0 1.2em 0 0 !important;
+  .sidebar [itemscope] {
+    grid-template-columns: 60px 1fr;
+    row-gap: 0.2em;
   }
 
-  .intro {
-    flex-direction: column-reverse;
-    gap: 1em;
+  .sidebar .author__avatar {
+    grid-row: 1 / span 2;
   }
 
-  .intro-photo {
-    flex-basis: auto;
-    width: 110px;
-    height: 110px;
-    border-radius: 50%;
+  .sidebar .author__avatar img {
+    width: 60px !important;
+    height: 60px !important;
+    max-width: 60px !important;
   }
 
-  .page__content .news-list li {
-    flex-direction: column;
-    gap: 0;
+  .sidebar .author__urls-wrapper {
+    grid-column: 2 !important;
+    margin-top: 0.1em !important;
   }
 
-  .news-date {
-    flex-basis: auto;
+  .sidebar .author__urls {
+    align-items: center;
+    justify-content: flex-start !important;
+    gap: 0.2em 1em !important;
   }
 
-  .gallery-grid {
-    column-count: 1;
-  }
-
-  .pdf-container {
-    height: 700px;
+  .sidebar .author__urls li {
+    justify-content: flex-start !important;
+    font-size: 0.8em !important;
   }
 }
