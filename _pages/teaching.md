@@ -1,9 +1,8 @@
 ---
 layout: single
-title: ""
+title: "Teaching"
 permalink: /teaching/
-author_profile: true
-classes: wide
+author_profile: false
 ---
 
 ## Teaching Philosophy

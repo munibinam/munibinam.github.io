@@ -2,8 +2,7 @@
 layout: single
 title: ""
 permalink: /photography/
-author_profile: true
-classes: wide
+author_profile: false
 ---
 
 ## Photography
