@@ -56,10 +56,10 @@ redirect_from:
 }
 </style>
 
-<div class="pdf-container">
-  <iframe src="https://www.dropbox.com/scl/fi/dg5av3wwf383md7k1zii7/CV_INAM.pdf?rlkey=wsxymxlp8uyq11aywruu777p7&st=dyapsirb&raw=1" allowfullscreen></iframe>
+<div class="download-link-box">
+  <p><a href="/files/Inam_CV_2026.pdf" target="_blank">Download CV (PDF)</a> · Last updated November 2026</p>
 </div>
 
-<div class="download-link-box">
-  <p>If the PDF doesn't display properly, you can <a href="https://www.dropbox.com/scl/fi/dg5av3wwf383md7k1zii7/CV_INAM.pdf?rlkey=wsxymxlp8uyq11aywruu777p7&st=dyapsirb&dl=1" target="_blank">download the CV directly</a>.</p>
+<div class="pdf-container">
+  <iframe src="/files/Inam_CV_2026.pdf" title="Munib Inam CV"></iframe>
 </div>

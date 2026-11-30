@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Postdoctoral Associate at the University of Florida"
+excerpt: "Postdoctoral Research Associate at the University of Florida"
 author_profile: true
 redirect_from:
   - /about/
@@ -303,87 +303,154 @@ classes: wide
     padding: 1.5em;
   }
 }
+
+.news-section {
+  background: white;
+  padding: 1.5em 2em;
+  margin: 1.5em 0;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 1.2em;
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--border-color);
+  color: #555;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-date {
+  flex: 0 0 5.5em;
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .news-section { padding: 1em 1.2em; }
+  .news-list li { flex-direction: column; gap: 0.2em; }
+}
 </style>
 
 ## About
 
-I am an applied economist working in natural resource economics. My research uses econometric methods to study how natural resources respond to economic and environmental pressures, with the goal of producing rigorous evidence that informs resource management and policy.
+I am an applied economist and Postdoctoral Research Associate in the Natural Resource Economics Program at the University of Florida's Southwest Florida Research and Education Center (Food and Resource Economics). My research uses econometric methods to study how agriculture and water resources respond to extreme weather and policy, with the goal of producing rigorous evidence that informs resource management.
 
-Through an interdisciplinary approach, my work connects economic science with environmental policy to develop tools that help communities and policymakers manage natural resources sustainably.
-
----
+At UF, I also work on the economics of Florida citrus and specialty crops, turning research into decision-support tools and articles for growers and extension audiences. I received my Ph.D. in Agricultural Economics from the University of Kentucky in 2026.
 
 <div class="focus-areas">
   <h2>Research Fields</h2>
   <div class="focus-fields">
-    Natural Resource Economics • Applied Econometrics • Agricultural Economics
+    Agricultural Economics • Agricultural Policy • Environmental &amp; Resource Economics • Water Resource Management • Applied Econometrics • Production Economics
   </div>
 </div>
 
----
+## Recent Highlights
 
-## Dissertation
+<div class="news-section">
+  <ul class="news-list">
+    <li><span class="news-date">Nov 2026</span><span>New <em>Southern Ag Today</em> article: <a href="https://southernagtoday.org/2026/11/23/organic-citrus-national-growth-southern-decline/" target="_blank">Organic Citrus: National Growth, Southern Decline</a></span></li>
+    <li><span class="news-date">Nov 2026</span><span>Invited speaker on the economics of organic citrus production at <a href="https://organic-center.org/science-grove-research-organic-solutions-citrus-greening" target="_blank">Science in the Grove</a>, The Organic Center</span></li>
+    <li><span class="news-date">2026</span><span>Released the <a href="https://swfrec.ifas.ufl.edu/apps/FLCitrus_CoverCrops_PlanningTool.html" target="_blank">Cover Crops Planning Tool for Florida Citrus</a>, an interactive decision-support tool for growers</span></li>
+    <li><span class="news-date">2026</span><span>Seminar at Mississippi State University, Department of Agricultural Economics</span></li>
+    <li><span class="news-date">2026</span><span>Completed my Ph.D. at the University of Kentucky and joined the University of Florida as a Postdoctoral Research Associate</span></li>
+    <li><span class="news-date">2025</span><span>1st place, Job Market Paper Competition, Southern Agricultural Economics Association</span></li>
+  </ul>
+</div>
 
-My dissertation explores the implications of extreme weather events on natural resource outcomes:
+## Selected Research
 
-<div class="chapter-section" id="dissertation-research">
-  <div class="chapter-number">Chapter 1</div>
+<div class="chapter-section" id="job-market-paper">
+  <div class="chapter-number">Job Market Paper</div>
   <div class="chapter-title">
-    <a href="/files/Job_market_paper_2025.pdf" target="_blank">Measuring Extreme Weather: Implications for Applied Economics Research</a>
+    <a href="https://www.dropbox.com/scl/fi/cgcfv59vz63c433yha5wu/Job_Market_Paper_INAM.pdf?rlkey=cy58pr2e0fi9k6vgcowmjtr6p&amp;e=1&amp;st=gqz4tzew&amp;dl=0" target="_blank">Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States</a>
   </div>
 
-  <p>Many weather exposure measures are nonlinear transformations of interpolated station data. Because transformation and spatial interpolation do not commute, the order in which they are applied matters. Using weather from 1940 to 2024, we show that interpolating before transforming compresses the extreme-heat tail with cross-validated deviations exceeding 40 percent at 35 degrees Celsius. This compression propagates into yield-damage estimates primarily through measured inputs rather than estimated coefficients, and into downstream conclusions about crop insurance pricing, farmer adaptation and warming projections.</p>
+  <p>Many weather exposure measures are nonlinear transformations of interpolated station data. Because transformation and spatial interpolation do not commute, the order in which they are applied matters. Using weather from 1940 to 2024, I show that interpolating before transforming compresses the extreme-heat tail with cross-validated deviations exceeding 40 percent at 35 degrees Celsius. This compression propagates into yield-damage estimates primarily through measured inputs rather than estimated coefficients, and into downstream conclusions about crop insurance pricing, farmer adaptation and warming projections.</p>
 
   <div class="chapter-meta">
-    <span class="status-badge">Under Review • Job Market Paper</span>
+    <span class="status-badge">Under Review: <em>AER: Insights</em></span>
+    <span class="status-badge">1st Place, SAEA Job Market Paper Competition</span>
   </div>
 </div>
 
 <div class="chapter-section">
-  <div class="chapter-number">Chapter 2</div>
-  <div class="chapter-title">The Impact of Extreme Weather Events on Drinking Water Quality in the United States</div>
+  <div class="chapter-number">With Steven Buck</div>
+  <div class="chapter-title">Extreme Weather and Drinking Water Quality: Evidence from Kentucky</div>
 
-  <p>Daily weather aggregates can mask the temporal patterns that affect drinking water contamination. Using hourly weather data and water compliance samples from Kentucky community water systems (2005–2024), we show that disinfection byproduct concentrations respond most strongly to sustained heat, whereas microbial contamination responds most strongly to short-duration precipitation intensity. A shift from the 25th to 75th percentile of the 14-day temperature distribution raises trihalomethane concentrations by 42 percent, and each 5 mm per hour increase in peak hourly rainfall intensity raises total coliform detection by about 12 percent relative to baseline. Temperature effects on disinfection byproducts are about twice as large in communities with high poverty rates, and at high temperatures, the effects continue to rise in small systems but level off in larger systems. The findings suggest that both monitoring and adaptation policy may be more effective when aligned with the underlying contamination pathway.</p>
+  <p>Daily weather aggregates can mask the temporal patterns that affect drinking water contamination. Using hourly weather data and water compliance samples from Kentucky community water systems (2005–2024), we show that disinfection byproduct concentrations respond most strongly to sustained heat, whereas microbial contamination responds most strongly to short-duration precipitation intensity. A shift from the 25th to 75th percentile of the 14-day temperature distribution raises trihalomethane concentrations by 42 percent, and each 5 mm per hour increase in peak hourly rainfall intensity raises total coliform detection by about 12 percent relative to baseline. Temperature effects on disinfection byproducts are about twice as large in communities with high poverty rates, and at high temperatures, the effects continue to rise in small systems but level off in larger systems.</p>
 
   <div class="chapter-meta">
-    <span class="status-badge">Working Paper</span>
+    <span class="status-badge">Under Review: <em>Water Resources Research</em></span>
     <span class="chapter-link-small">Paper available upon request</span>
   </div>
 </div>
 
 <div class="chapter-section">
-  <div class="chapter-number">Chapter 3</div>
+  <div class="chapter-number">With Mehdi Nemati and Steven Buck</div>
   <div class="chapter-title">
-  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5901666" target="_blank">Lot Size Composition and Welfare Effects of Water Conservation Mandates</a>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5901666" target="_blank">Lot Size Composition and the Welfare Effects of Water Conservation Mandates</a>
   </div>
 
-  <p>We examine how lot size composition and housing wealth shape price elasticity, conservation under California’s 2015 drought mandate, and the resulting welfare costs. Using a panel of water agencies, we exploit within-agency temporal variation in housing characteristics. Agencies with more large-lot parcels are more price responsive, while wealthier agencies are less so. The mandate reduced consumption across all agency types, including those with near-zero price elasticity. Agencies with the least elastic demand bear the highest welfare cost per unit saved, though these estimates are imprecise near zero elasticity. The findings indicate that mandates reduce use even where prices do not, so the two instruments reach different groups rather than being interchangeable.</p>
+  <p>We examine how lot size composition and housing wealth shape price elasticity, conservation under California’s 2015 drought mandate, and the resulting welfare costs. Using a panel of water agencies, we exploit within-agency temporal variation in housing characteristics. Agencies with more large-lot parcels are more price responsive, while wealthier agencies are less so. The mandate reduced consumption across all agency types, including those with near-zero price elasticity. Agencies with the least elastic demand bear the highest welfare cost per unit saved. The findings indicate that mandates reduce use even where prices do not, so the two instruments reach different groups rather than being interchangeable.</p>
 
   <div class="chapter-meta">
-    <span class="status-badge">Working Paper</span>
-    <span class="chapter-link-small">Under Review • Paper available upon request</span>
+    <span class="status-badge">Under Review: <em>Water Economics and Policy</em></span>
   </div>
 </div>
 
----
+<div class="chapter-section">
+  <div class="chapter-number">With Tara Wade and K. Amon</div>
+  <div class="chapter-title">Can Antibiotic Trunk Injection Restore Citrus Profitability in Florida? Evidence from a Grower Survey</div>
+
+  <p>Using a survey of Florida citrus growers, we examine the adoption of oxytetracycline trunk injection to manage citrus greening, whether growers recover its costs, and the barriers that limit its use.</p>
+
+  <div class="chapter-meta">
+    <span class="status-badge">Under Review: <em>Food Policy</em></span>
+  </div>
+</div>
+
+<p style="text-align: center; margin-top: 2em;">
+  <a href="/publications/" class="portfolio-link">All Research, Extension Work &amp; Talks →</a>
+</p>
 
 <div class="background-section">
   <h3>Academic Background</h3>
   <ul>
-    <li><strong>Postdoctoral Associate - Department of Food and Resource Economics </strong> — University of Florida</li>
-    <li><strong>PhD Degree - Agricultural Economics</strong> — University of Kentucky</li>
-    <li><strong>Visiting Researcher - Department of Public Policy </strong> — University of California, Riverside</li>
-    <li><strong>Masters Degree - Economics</strong> — Vanderbilt University</li>
-    <li><strong>Bachelors Degree - Economics</strong> — National University of Sciences and Technology</li>
+    <li><strong>Postdoctoral Research Associate, Food and Resource Economics</strong> — University of Florida, 2026–Present</li>
+    <li><strong>Ph.D., Agricultural Economics</strong> — University of Kentucky, 2026</li>
+    <li><strong>Visiting Graduate Student</strong> — University of California, Riverside, 2022</li>
+    <li><strong>M.A., Economics</strong> — Vanderbilt University, 2020</li>
+    <li><strong>B.S., Economics</strong> — National University of Sciences and Technology, 2017</li>
+  </ul>
+
+  <h3>Honors and Awards</h3>
+  <ul>
+    <li><strong>1st Place, Job Market Paper Competition</strong> — Southern Agricultural Economics Association, 2025</li>
+    <li><strong>3rd Place, Poster Competition</strong> — Southern Agricultural Economics Association, 2023</li>
+    <li><strong>James S. and Rosemary Worley Award</strong> — Vanderbilt University, 2020</li>
+    <li><strong>Full-Tuition Merit Scholarship</strong> — Vanderbilt University, 2018–2020</li>
   </ul>
 
   <h3>Technical Skills</h3>
   <ul>
     <li><strong>Econometric Methods:</strong> Panel data analysis, spatial econometrics, causal inference, difference-in-differences</li>
-    <li><strong>Programming & Software:</strong> R, Python, Stata, ArcGIS, Tableau, HTML, high-performance computing clusters</li>
-    <li><strong>Data Management:</strong> Large-scale climate datasets (PRISM, NOAA), agricultural surveys (NASS), EPA environmental monitoring data</li>
+    <li><strong>Programming &amp; Software:</strong> R, Stata, Python, SPSS, GAMS, AIMMS, Mathematica, ArcGIS/QGIS, LaTeX, high-performance computing (HPC/SLURM)</li>
+    <li><strong>Data:</strong> Large-scale climate datasets (PRISM, NOAA), agricultural surveys (NASS), EPA environmental monitoring data, grower surveys</li>
   </ul>
-
 </div>
 
 ---

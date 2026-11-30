@@ -5,7 +5,7 @@ locale: "en-US"
 title: "Munib Inam"
 title_separator: "-"
 name: &name "Munib Inam"
-description: &description "Postdoctoral Associate at the University of Florida"
+description: &description "Postdoctoral Research Associate at the University of Florida"
 url: https://munibinam.github.io
 baseurl: ""
 repository: "munibinam/munibinam.github.io"
@@ -51,7 +51,7 @@ analytics:
 author:
   name: "Munib Inam"
   avatar: "https://munibinam.github.io/images/profile2.jpg"
-  bio: "Postdoctoral Associate at the University of Florida"
+  bio: "Postdoctoral Research Associate at the University of Florida"
   location: "Immokalee, Florida"
   email: "inamm@ufl.edu"
   github: "munibinam"
