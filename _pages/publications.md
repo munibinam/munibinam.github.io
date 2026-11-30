@@ -65,7 +65,7 @@ classes: wide
 
 <ul class="talk-list">
   <li>Economics of organic citrus production in Florida<span class="talk-venue">, <a href="https://organic-center.org/science-grove-research-organic-solutions-citrus-greening" target="_blank">Science in the Grove: Research for Organic Solutions to Citrus Greening</a>, The Organic Center, November 2026</span></li>
-  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States”<span class="talk-venue">, Mississippi State University, Department of Agricultural Economics Spring Seminar Series, 2026</span></li>
+  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States,”<span class="talk-venue"> Mississippi State University, Department of Agricultural Economics Spring Seminar Series, 2026</span></li>
 </ul>
 
 ## Conference Presentations
@@ -73,41 +73,41 @@ classes: wide
 ### 2026
 
 <ul class="talk-list">
-  <li>“Oxytetracycline Trunk Injection in Florida Citrus: Grower-Level Evidence on Adoption, Cost Recovery, and Barriers”<span class="talk-venue">, 9th Annual South Florida Research Symposium, UF Tropical Research and Education Center, Homestead, FL</span></li>
+  <li>“Oxytetracycline Trunk Injection in Florida Citrus: Grower-Level Evidence on Adoption, Cost Recovery, and Barriers,”<span class="talk-venue"> 9th Annual South Florida Research Symposium, UF Tropical Research and Education Center, Homestead, FL</span></li>
 </ul>
 
 ### 2025
 
 <ul class="talk-list">
-  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States”<span class="talk-venue">, Heartland Environmental and Resource Economics, IL</span></li>
-  <li>“Beyond Averages: Sub-Daily Extremes and Their Impact on Drinking Water Quality”<span class="talk-venue">, Management and Policy Challenges in a Water-Uncertain World, Austin, TX</span></li>
-  <li>“The Impact of Extreme Weather Events on Drinking Water Quality in Kentucky”<span class="talk-venue">, Kentucky Water Resources Annual Symposium, Lexington, KY</span></li>
-  <li>“Management and Policy Challenges in a Water-Scarce World: Part II Panel Discussion”<span class="talk-venue">, Universities Council on Water Resources, Minneapolis, MN</span></li>
-  <li>“The Effects of Drought and Extreme Precipitation on U.S. Corn Yields”<span class="talk-venue">, Universities Council on Water Resources, Minneapolis, MN</span></li>
-  <li>“The Impacts of Weather Measurement Errors on Agricultural Productivity Estimates”<span class="talk-venue">, Universities Council on Water Resources, Minneapolis, MN</span></li>
-  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States”<span class="talk-venue">, Southern Agricultural Economics Association, Irving, TX (1st Place, Job Market Paper Competition)</span></li>
-  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States”<span class="talk-venue">, Management and Policy Challenges in a Water-Uncertain World, Memphis, TN</span></li>
+  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States,”<span class="talk-venue"> Heartland Environmental and Resource Economics, IL</span></li>
+  <li>“Beyond Averages: Sub-Daily Extremes and Their Impact on Drinking Water Quality,”<span class="talk-venue"> Management and Policy Challenges in a Water-Uncertain World, Austin, TX</span></li>
+  <li>“The Impact of Extreme Weather Events on Drinking Water Quality in Kentucky,”<span class="talk-venue"> Kentucky Water Resources Annual Symposium, Lexington, KY</span></li>
+  <li>“Management and Policy Challenges in a Water-Scarce World: Part II Panel Discussion,”<span class="talk-venue"> Universities Council on Water Resources, Minneapolis, MN</span></li>
+  <li>“The Effects of Drought and Extreme Precipitation on U.S. Corn Yields,”<span class="talk-venue"> Universities Council on Water Resources, Minneapolis, MN</span></li>
+  <li>“The Impacts of Weather Measurement Errors on Agricultural Productivity Estimates,”<span class="talk-venue"> Universities Council on Water Resources, Minneapolis, MN</span></li>
+  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States,”<span class="talk-venue"> Southern Agricultural Economics Association, Irving, TX (1st Place, Job Market Paper Competition)</span></li>
+  <li>“Measuring Extreme Weather and its Effects on Agricultural Productivity in the United States,”<span class="talk-venue"> Management and Policy Challenges in a Water-Uncertain World, Memphis, TN</span></li>
 </ul>
 
 ### 2024
 
 <ul class="talk-list">
-  <li>“The Impact of Extreme Weather on Agriculture in Kentucky, USA”<span class="talk-venue">, Southern Agricultural Economics Association, Atlanta, GA</span></li>
+  <li>“The Impact of Extreme Weather on Agriculture in Kentucky, USA,”<span class="talk-venue"> Southern Agricultural Economics Association, Atlanta, GA</span></li>
 </ul>
 
 ### 2023
 
 <ul class="talk-list">
-  <li>“Frequent and Intense Rainfall Events and Implications for Wheat Yields and Profitability in Kentucky”<span class="talk-venue">, Small Grain Growers Associations, Elizabethtown, KY</span></li>
-  <li>“Modeling Uncertainty in the Effects of Climate Change on Agricultural Land and Water Use”<span class="talk-venue">, Universities Council on Water Resources, Fort Collins, CO</span></li>
-  <li>“Heterogeneous Effects of Housing Lot Size Composition on Water Consumption: Evidence from Water Agencies in California”<span class="talk-venue">, Agricultural and Applied Economics Association, Washington, DC</span></li>
+  <li>“Frequent and Intense Rainfall Events and Implications for Wheat Yields and Profitability in Kentucky,”<span class="talk-venue"> Small Grain Growers Associations, Elizabethtown, KY</span></li>
+  <li>“Modeling Uncertainty in the Effects of Climate Change on Agricultural Land and Water Use,”<span class="talk-venue"> Universities Council on Water Resources, Fort Collins, CO</span></li>
+  <li>“Heterogeneous Effects of Housing Lot Size Composition on Water Consumption: Evidence from Water Agencies in California,”<span class="talk-venue"> Agricultural and Applied Economics Association, Washington, DC</span></li>
 </ul>
 
 ### 2022
 
 <ul class="talk-list">
-  <li>“The Impact of Extreme Weather Events on Water Quality in Kentucky, USA”<span class="talk-venue">, Southern Agricultural Economics Association, Oklahoma City, OK</span></li>
-  <li>“Kentucky’s Water Quality and Extreme Weather”<span class="talk-venue">, John P. Wyatt, M.D. Environment and Health Symposium, Lexington, KY</span></li>
+  <li>“The Impact of Extreme Weather Events on Water Quality in Kentucky, USA,”<span class="talk-venue"> Southern Agricultural Economics Association, Oklahoma City, OK</span></li>
+  <li>“Kentucky’s Water Quality and Extreme Weather,”<span class="talk-venue"> John P. Wyatt, M.D. Environment and Health Symposium, Lexington, KY</span></li>
 </ul>
 
 Extension publications and decision-support tools are listed on the [Extension](/extension/) page. For a complete record, see my <a href="/files/Inam_CV_2026.pdf" target="_blank">CV</a>.

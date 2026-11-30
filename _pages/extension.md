@@ -53,7 +53,7 @@ I work with growers, extension professionals, and industry partners on the econo
 
 <ul class="talk-list">
   <li>Economics of organic citrus production in Florida<span class="talk-venue">, <a href="https://organic-center.org/science-grove-research-organic-solutions-citrus-greening" target="_blank">Science in the Grove: Research for Organic Solutions to Citrus Greening</a>, The Organic Center, November 2026</span></li>
-  <li>“Frequent and Intense Rainfall Events and Implications for Wheat Yields and Profitability in Kentucky”<span class="talk-venue">, Small Grain Growers Associations, Elizabethtown, KY, 2023</span></li>
+  <li>“Frequent and Intense Rainfall Events and Implications for Wheat Yields and Profitability in Kentucky,”<span class="talk-venue"> Small Grain Growers Associations, Elizabethtown, KY, 2023</span></li>
 </ul>
 
 For a complete record, see my <a href="/files/Inam_CV_2026.pdf" target="_blank">CV</a>.

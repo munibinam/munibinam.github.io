@@ -849,3 +849,36 @@ button.greedy-nav__toggle {
 .page__hero--overlay {
   animation: none !important;
 }
+
+/* Keep the content column full width even on pages without long text (e.g., the CV viewer) */
+@media (min-width: 1024px) {
+  #main {
+    width: 100%;
+  }
+
+  .page {
+    width: calc(100% - 300px);
+  }
+
+  .page__inner-wrap,
+  .page__content {
+    width: 100%;
+  }
+}
+
+/* Light footer instead of the theme's black bar */
+.page__footer {
+  background-color: #f7f7f7 !important;
+  color: #666 !important;
+  border-top: 1px solid #e1e4e8;
+}
+
+.page__footer a,
+.page__footer-copyright {
+  color: #666 !important;
+}
+
+/* One link color throughout the content */
+.page__content a {
+  color: #1f6fb2;
+}
