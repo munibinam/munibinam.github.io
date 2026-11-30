@@ -1242,3 +1242,62 @@ button.greedy-nav__toggle {
 .abstract p {
   margin-top: 0.8em;
 }
+
+/* Profile links are always shown inline, so drop the theme's dropdown pointer */
+.author__urls:before,
+.author__urls:after {
+  display: none !important;
+}
+
+/* Phone spacing fixes */
+@media (max-width: 768px) {
+  .sidebar [itemscope] {
+    margin: 0 !important;
+  }
+
+  .page {
+    padding-top: 0 !important;
+  }
+
+  .page__inner-wrap {
+    margin-top: 0 !important;
+  }
+
+  .page__content > h2:first-child {
+    margin-top: 0.5em !important;
+  }
+
+  .news-date {
+    flex-basis: auto;
+  }
+
+  .focus-areas {
+    margin: 1.5em 0;
+    padding: 1.2em 1em;
+  }
+
+  .focus-areas h2 {
+    margin-top: 0;
+  }
+
+  .chapter-section {
+    padding: 1.2em;
+  }
+
+  .year-section {
+    padding: 1em 0.75em;
+  }
+
+  .year-header {
+    margin-bottom: 0.8em;
+  }
+
+  .presentation-item {
+    padding: 0.9em;
+    margin: 0.8em 0;
+  }
+
+  .teaching-section {
+    padding: 1.2em;
+  }
+}
