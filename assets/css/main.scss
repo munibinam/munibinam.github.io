@@ -882,3 +882,134 @@ button.greedy-nav__toggle {
 .page__content a {
   color: #1f6fb2;
 }
+
+/* ==========================================================================
+   Tighter vertical rhythm and consistent alignment
+   ========================================================================== */
+
+body {
+  line-height: 1.6;
+}
+
+.page__content p,
+.page__content li {
+  margin-bottom: 0.8em;
+}
+
+/* Start the content right under the menu, level with the sidebar */
+.page {
+  margin-top: 0;
+  margin-bottom: 1em;
+  padding-top: 1.5em;
+}
+
+.page__inner-wrap {
+  margin-top: 0;
+}
+
+.sidebar {
+  margin-top: 0;
+  padding-top: 1.5em;
+}
+
+.page__content > :first-child {
+  margin-top: 0;
+}
+
+.page__content h2 {
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  padding-bottom: 0.3em;
+}
+
+/* Paper and list entries */
+.page__content .pub-list {
+  margin-bottom: 0.5em;
+}
+
+.page__content .pub-list > li {
+  padding: 0.7em 0;
+  margin: 0;
+}
+
+.page__content .pub-summary {
+  margin: 0.3em 0 0.2em 0;
+}
+
+.page__content .abstract {
+  margin: 0;
+}
+
+.page__content .abstract p {
+  margin: 0.5em 0 0 0;
+}
+
+.page__content .news-list li,
+.page__content .cv-list li {
+  margin: 0;
+  padding: 0.2em 0;
+}
+
+.page__content .talk-list li {
+  margin-bottom: 0.35em;
+}
+
+.page__content .more-link,
+.page__content .fields-line {
+  margin-bottom: 0.6em;
+}
+
+.page__footer {
+  margin-top: 2em;
+}
+
+/* Phones: one left edge for the profile card and the content */
+@media (max-width: 768px) {
+  #main {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .sidebar {
+    padding: 1em 0 !important;
+  }
+
+  .page {
+    padding: 0 !important;
+  }
+
+  .page__content {
+    padding: 1em 0 0 0 !important;
+  }
+
+  .sidebar [itemscope] {
+    grid-template-columns: 60px 1fr;
+    row-gap: 0.2em;
+  }
+
+  .sidebar .author__avatar {
+    grid-row: 1 / span 2;
+  }
+
+  .sidebar .author__avatar img {
+    width: 60px !important;
+    height: 60px !important;
+    max-width: 60px !important;
+  }
+
+  .sidebar .author__urls-wrapper {
+    grid-column: 2 !important;
+    margin-top: 0.1em !important;
+  }
+
+  .sidebar .author__urls {
+    align-items: center;
+    justify-content: flex-start !important;
+    gap: 0.2em 1em !important;
+  }
+
+  .sidebar .author__urls li {
+    justify-content: flex-start !important;
+    font-size: 0.8em !important;
+  }
+}
